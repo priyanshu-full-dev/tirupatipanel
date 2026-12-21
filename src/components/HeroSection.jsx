@@ -97,10 +97,10 @@ export default function HeroSection({ onOpenContact }) {
   }
 
   return (
-    <section id="home" className="relative pt-[112px] sm:pt-[118px] overflow-hidden">
+    <section id="home" className="relative pt-[100px] sm:pt-[118px] overflow-hidden">
       {/* Main Hero Canvas */}
       <div
-        className="relative min-h-[590px] sm:min-h-[650px] flex flex-col items-center justify-center px-4 pt-6 pb-12 sm:pt-8 sm:pb-14 starfield-bg"
+        className="relative min-h-[520px] sm:min-h-[650px] flex flex-col items-center justify-center px-4 pt-5 pb-10 sm:pt-8 sm:pb-14 starfield-bg"
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
       >
@@ -151,6 +151,8 @@ export default function HeroSection({ onOpenContact }) {
               <img
                 src={orb.src}
                 alt={orb.alt}
+                loading="eager"
+                decoding="async"
                 className="max-h-10 max-w-full w-auto object-contain select-none"
                 draggable={false}
               />
@@ -202,7 +204,7 @@ export default function HeroSection({ onOpenContact }) {
             </div>
 
             <h1
-              className="mt-4 font-display font-black tracking-tight uppercase leading-[1.03] text-[36px] sm:text-[54px] lg:text-[64px] drop-shadow-[0_12px_34px_rgba(0,0,0,0.75)]"
+              className="mt-4 font-display font-black tracking-tight uppercase leading-[1.06] sm:leading-[1.03] text-[30px] min-[400px]:text-[35px] sm:text-[54px] lg:text-[64px] drop-shadow-[0_12px_34px_rgba(0,0,0,0.75)]"
               style={{ fontFamily: 'var(--font-display)' }}
             >
               <span className="block text-white">{slide.line1}</span>
@@ -216,24 +218,24 @@ export default function HeroSection({ onOpenContact }) {
 
             {slide.serviceLine && (
               <p
-                className="mt-3 px-4 py-1.5 rounded-full border border-amber-400/25 bg-amber-500/[0.06] text-[12px] sm:text-[14px] font-semibold tracking-[0.08em] text-amber-200 uppercase"
+                className="mt-3 px-3.5 sm:px-4 py-1.5 rounded-2xl sm:rounded-full border border-amber-400/25 bg-amber-500/[0.06] text-[10.5px] sm:text-[13.5px] font-semibold tracking-[0.06em] sm:tracking-[0.08em] text-amber-200 uppercase leading-snug max-w-full"
                 style={{ fontFamily: 'var(--font-serif-brand)' }}
               >
                 {slide.serviceLine}
               </p>
             )}
 
-            <p className="mt-3.5 max-w-[600px] mx-auto text-sm sm:text-[15.5px] text-slate-300/95 leading-relaxed">
+            <p className="mt-3.5 max-w-[600px] mx-auto text-[13px] sm:text-[15.5px] text-slate-300/95 leading-relaxed px-1">
               {slide.subtitle}
             </p>
           </div>
 
           {/* Dual CTA Row */}
-          <div className="mt-7 flex flex-wrap items-center justify-center gap-3.5">
+          <div className="mt-6 sm:mt-7 w-full sm:w-auto flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-3.5 max-w-[340px] sm:max-w-none">
             <button
               type="button"
               onClick={handleCta}
-              className="btn-shimmer px-8 sm:px-9 py-3.5 rounded-full bg-gold-gradient text-slate-950 font-extrabold text-xs sm:text-[13px] tracking-[0.12em] uppercase inline-flex items-center gap-2 glow-gold transition-transform hover:scale-[1.03] active:scale-95 cursor-pointer"
+              className="btn-shimmer w-full sm:w-auto px-7 sm:px-9 py-3.5 rounded-full bg-gold-gradient text-slate-950 font-extrabold text-xs sm:text-[13px] tracking-[0.12em] uppercase inline-flex items-center justify-center gap-2 glow-gold transition-transform hover:scale-[1.03] active:scale-95 cursor-pointer"
             >
               <Zap className="w-4 h-4 fill-slate-950" />
               <span>{slide.cta}</span>
@@ -242,7 +244,7 @@ export default function HeroSection({ onOpenContact }) {
             <button
               type="button"
               onClick={() => onOpenContact('Instant Panel ID Inquiry')}
-              className="px-7 py-3.5 rounded-full border border-amber-400/35 bg-white/[0.04] hover:bg-amber-500/10 hover:border-amber-400/65 text-amber-200 font-bold text-xs sm:text-[13px] tracking-[0.1em] uppercase inline-flex items-center gap-1.5 backdrop-blur-md transition-all active:scale-95 cursor-pointer"
+              className="w-full sm:w-auto px-7 py-3.5 rounded-full border border-amber-400/35 bg-white/[0.04] hover:bg-amber-500/10 hover:border-amber-400/65 text-amber-200 font-bold text-xs sm:text-[13px] tracking-[0.1em] uppercase inline-flex items-center justify-center gap-1.5 backdrop-blur-md transition-all active:scale-95 cursor-pointer"
             >
               <span>GET INSTANT ID</span>
               <ArrowDownRight className="w-4 h-4" />
@@ -286,19 +288,21 @@ export default function HeroSection({ onOpenContact }) {
       {/* Golden Hairline Top Divider + 4-Column Stats Bar */}
       <div className="relative border-y border-white/[0.08] bg-gradient-to-b from-[#0b0d14] to-[#06080d]">
         <div className="pointer-events-none absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-amber-400/55 to-transparent" />
-        <div className="max-w-[1280px] mx-auto px-4 sm:px-6 grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-white/[0.07]">
-          {STATS.map((stat) => (
+        <div className="max-w-[1280px] mx-auto px-2 sm:px-6 grid grid-cols-2 lg:grid-cols-4">
+          {STATS.map((stat, idx) => (
             <div
               key={stat.label}
-              className="py-6 sm:py-8 px-4 text-center hover:bg-amber-500/[0.03] transition-colors"
+              className={`py-6 sm:py-8 px-3 sm:px-4 text-center hover:bg-amber-500/[0.03] transition-colors border-white/[0.07] ${
+                idx < 2 ? 'border-b lg:border-b-0' : ''
+              } ${idx % 2 === 0 ? 'border-r' : ''} ${idx < 3 ? 'lg:border-r' : ''}`}
             >
               <div
-                className="text-3xl sm:text-[38px] font-black text-gold-gradient leading-none tracking-tight drop-shadow-[0_0_18px_rgba(245,176,20,0.2)]"
+                className="text-2xl sm:text-[38px] font-black text-gold-gradient leading-none tracking-tight drop-shadow-[0_0_18px_rgba(245,176,20,0.2)]"
                 style={{ fontFamily: 'var(--font-display)' }}
               >
                 {stat.value}
               </div>
-              <div className="mt-2 text-[10px] sm:text-[11px] font-semibold tracking-[0.16em] text-slate-400 uppercase">
+              <div className="mt-2 text-[9.5px] sm:text-[11px] font-semibold tracking-[0.12em] sm:tracking-[0.16em] text-slate-400 uppercase leading-snug">
                 {stat.label}
               </div>
             </div>

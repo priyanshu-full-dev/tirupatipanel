@@ -62,9 +62,9 @@ export default function Navbar({ onOpenContact, onSelectCategory }) {
     <header className="fixed top-0 inset-x-0 z-50">
       {/* Top Disclaimer Ticker */}
       <div className="bg-[#050609]/95 border-b border-white/[0.08] backdrop-blur-md">
-        <div className="flex items-center h-9 px-3 sm:px-6 overflow-hidden">
-          <div className="shrink-0 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full border border-amber-500/40 bg-amber-500/10 text-amber-400 text-[10px] font-bold tracking-widest mr-3">
-            <AlertTriangle className="w-3 h-3" />
+        <div className="flex items-center h-8 sm:h-9 px-2.5 sm:px-6 overflow-hidden">
+          <div className="shrink-0 inline-flex items-center gap-1 px-2 sm:px-2.5 py-0.5 rounded-full border border-amber-500/40 bg-amber-500/10 text-amber-400 text-[9px] sm:text-[10px] font-bold tracking-wider sm:tracking-widest mr-2 sm:mr-3">
+            <AlertTriangle className="w-2.5 h-2.5 sm:w-3 sm:h-3" />
             <span>DISCLAIMER</span>
           </div>
           <div className="overflow-hidden flex-1 marquee-wrapper">
@@ -83,9 +83,9 @@ export default function Navbar({ onOpenContact, onSelectCategory }) {
       </div>
 
       {/* Floating Pill Navbar */}
-      <div className="px-3 sm:px-6 pt-3 sm:pt-4">
+      <div className="px-2.5 sm:px-6 pt-2.5 sm:pt-4">
         <nav
-          className={`max-w-[1280px] mx-auto rounded-full border px-4 sm:px-5 h-16 sm:h-[68px] flex items-center justify-between gap-3 transition-all duration-300 ${
+          className={`max-w-[1280px] mx-auto rounded-full border px-3 sm:px-5 h-14 sm:h-[68px] flex items-center justify-between gap-2 sm:gap-3 transition-all duration-300 ${
             scrolled
               ? 'bg-[#080b12]/92 border-amber-400/20 shadow-[0_14px_40px_rgba(0,0,0,0.7)] backdrop-blur-xl'
               : 'bg-[#0a0c12]/80 border-white/10 backdrop-blur-md'
@@ -148,7 +148,13 @@ export default function Navbar({ onOpenContact, onSelectCategory }) {
 
         {/* Mobile Drawer */}
         {mobileOpen && (
-          <div className="xl:hidden max-w-[1280px] mx-auto mt-2 rounded-2xl border border-amber-400/20 bg-[#090c14]/96 backdrop-blur-xl p-4 shadow-2xl space-y-1.5">
+          <>
+            <div
+              className="xl:hidden fixed inset-0 top-[100px] bg-black/55 backdrop-blur-[2px] -z-10"
+              onClick={() => setMobileOpen(false)}
+              aria-hidden="true"
+            />
+            <div className="xl:hidden max-w-[1280px] mx-auto mt-2 max-h-[75vh] overflow-y-auto rounded-2xl border border-amber-400/25 bg-[#090c14]/98 backdrop-blur-xl p-4 shadow-2xl space-y-1.5">
             {NAV_ITEMS.map((item) => {
               const isActive = currentActiveId === item.id
               return (
@@ -178,6 +184,7 @@ export default function Navbar({ onOpenContact, onSelectCategory }) {
               CONTACT NOW
             </button>
           </div>
+          </>
         )}
       </div>
     </header>

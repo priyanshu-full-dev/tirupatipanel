@@ -79,11 +79,11 @@ export default function ShowcaseSection({ onOpenContact }) {
           </div>
 
           {/* CTA Buttons */}
-          <div className="flex flex-wrap items-center gap-3.5 pt-2">
+          <div className="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 sm:gap-3.5 pt-2">
             <button
               type="button"
               onClick={() => onOpenContact('White Label Brand Launch')}
-              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gold-gradient text-slate-950 font-extrabold text-xs tracking-[0.1em] uppercase glow-gold transition-transform active:scale-95 cursor-pointer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-gold-gradient text-slate-950 font-extrabold text-xs tracking-[0.1em] uppercase glow-gold transition-transform active:scale-95 cursor-pointer"
             >
               <Rocket className="w-4 h-4" />
               <span>LAUNCH YOUR BRAND NOW</span>
@@ -92,7 +92,7 @@ export default function ShowcaseSection({ onOpenContact }) {
             <button
               type="button"
               onClick={scrollToAdvantages}
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-white/15 bg-white/[0.04] hover:border-amber-400/50 hover:text-amber-300 text-slate-100 font-semibold text-xs tracking-wide transition-colors cursor-pointer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full border border-white/15 bg-white/[0.04] hover:border-amber-400/50 hover:text-amber-300 text-slate-100 font-semibold text-xs tracking-wide transition-colors cursor-pointer"
             >
               <CheckCircle2 className="w-4 h-4 text-amber-400" />
               <span>View Key Advantages</span>
@@ -102,9 +102,9 @@ export default function ShowcaseSection({ onOpenContact }) {
 
         {/* Right Column: Live Platform Showcase Carousel */}
         <div className="lg:col-span-6">
-          <div className="relative rounded-3xl border border-amber-400/25 bg-[#0a0d15] p-3 shadow-[0_24px_70px_rgba(0,0,0,0.75)] overflow-hidden">
+          <div className="relative rounded-3xl border border-amber-400/25 bg-[#0a0d15] p-2.5 sm:p-3 shadow-[0_24px_70px_rgba(0,0,0,0.75)] overflow-hidden">
             <div
-              className={`relative min-h-[380px] sm:min-h-[420px] rounded-2xl bg-gradient-to-br ${slide.accent} border border-white/10 px-12 sm:px-14 py-6 sm:py-8 flex flex-col justify-between overflow-hidden`}
+              className={`relative min-h-[360px] sm:min-h-[420px] rounded-2xl bg-gradient-to-br ${slide.accent} border border-white/10 px-5 pt-6 pb-16 sm:px-14 sm:py-8 flex flex-col justify-between overflow-hidden`}
             >
               {/* Decorative radial rings */}
               <div className="pointer-events-none absolute -right-20 -bottom-20 w-72 h-72 rounded-full border border-amber-400/15" />
@@ -118,60 +118,62 @@ export default function ShowcaseSection({ onOpenContact }) {
               />
 
               {/* Top Tag */}
-              <div className="relative z-10 flex items-center justify-between gap-2">
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-emerald-400/35 bg-black/50 backdrop-blur-md text-[10px] font-bold tracking-[0.16em] text-emerald-300 uppercase">
+              <div className="relative z-10 flex flex-wrap items-center justify-between gap-2">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-emerald-400/35 bg-black/50 backdrop-blur-md text-[9.5px] sm:text-[10px] font-bold tracking-[0.14em] sm:tracking-[0.16em] text-emerald-300 uppercase">
                   <span className="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]" />
                   <span>{slide.tag}</span>
                 </div>
-                <span className="px-3 py-1 rounded-full bg-black/40 border border-white/10 text-[10px] font-bold text-amber-300 tracking-wider">
+                <span className="px-2.5 py-1 rounded-full bg-black/40 border border-white/10 text-[9.5px] sm:text-[10px] font-bold text-amber-300 tracking-wider">
                   TIRUPATI PANEL
                 </span>
               </div>
 
               {/* Center Visual Headline */}
-              <div className="relative z-10 my-6">
-                <p className="text-amber-300/95 font-semibold italic text-lg sm:text-xl">
+              <div className="relative z-10 my-5 sm:my-6">
+                <p className="text-amber-300/95 font-semibold italic text-base sm:text-xl">
                   {slide.eyebrow}
                 </p>
                 <h3
-                  className="mt-1 font-display font-black uppercase text-[32px] sm:text-[42px] leading-[1.02] tracking-tight text-white drop-shadow-lg"
+                  className="mt-1 font-display font-black uppercase text-[26px] sm:text-[42px] leading-[1.04] tracking-tight text-white drop-shadow-lg"
                   style={{ fontFamily: 'var(--font-display)' }}
                 >
                   {slide.title}
                 </h3>
-                <p className="mt-3 text-sm text-slate-300 max-w-md">{slide.subtitle}</p>
+                <p className="mt-2.5 sm:mt-3 text-xs sm:text-sm text-slate-300 max-w-md leading-relaxed">
+                  {slide.subtitle}
+                </p>
 
-                <div className="mt-5 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-amber-500/15 border border-amber-400/35 text-amber-300 text-[11px] font-bold tracking-wider">
-                  <TrendingUp className="w-3.5 h-3.5" />
+                <div className="mt-4 sm:mt-5 inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-amber-500/15 border border-amber-400/35 text-amber-300 text-[10px] sm:text-[11px] font-bold tracking-wider">
+                  <TrendingUp className="w-3.5 h-3.5 shrink-0" />
                   <span>{slide.pillText}</span>
                 </div>
               </div>
 
               {/* Bottom Mini Metrics Grid */}
-              <div className="relative z-10 grid grid-cols-3 gap-2.5">
+              <div className="relative z-10 grid grid-cols-3 gap-2 sm:gap-2.5">
                 {slide.metrics.map((m) => (
                   <div
                     key={m.label}
-                    className="rounded-xl bg-black/45 border border-white/10 backdrop-blur-md p-3 text-center"
+                    className="rounded-xl bg-black/45 border border-white/10 backdrop-blur-md p-2.5 sm:p-3 text-center"
                   >
-                    <div className="text-base sm:text-lg font-black text-gold-gradient leading-none">
+                    <div className="text-sm sm:text-lg font-black text-gold-gradient leading-none">
                       {m.val}
                     </div>
-                    <div className="mt-1 text-[10px] text-slate-300/80 uppercase tracking-wider">
+                    <div className="mt-1 text-[9px] sm:text-[10px] text-slate-300/80 uppercase tracking-wider leading-tight">
                       {m.label}
                     </div>
                   </div>
                 ))}
               </div>
 
-              {/* Prev / Next Overlay Arrows */}
+              {/* Prev / Next Overlay Arrows (bottom corners on mobile, centered sides on sm+) */}
               <button
                 type="button"
                 aria-label="Previous showcase slide"
                 onClick={() =>
                   setSlideIdx((i) => (i - 1 + SHOWCASE_SLIDES.length) % SHOWCASE_SLIDES.length)
                 }
-                className="absolute left-2.5 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-full bg-black/60 border border-white/15 hover:border-amber-400 text-white hover:text-amber-300 flex items-center justify-center transition-colors cursor-pointer"
+                className="absolute left-4 bottom-3.5 sm:left-2.5 sm:bottom-auto sm:top-1/2 sm:-translate-y-1/2 z-20 w-9 h-9 sm:w-8 sm:h-8 rounded-full bg-black/65 border border-white/20 hover:border-amber-400 text-white hover:text-amber-300 flex items-center justify-center transition-colors cursor-pointer"
               >
                 <ChevronLeft className="w-4 h-4" />
               </button>
@@ -179,7 +181,7 @@ export default function ShowcaseSection({ onOpenContact }) {
                 type="button"
                 aria-label="Next showcase slide"
                 onClick={() => setSlideIdx((i) => (i + 1) % SHOWCASE_SLIDES.length)}
-                className="absolute right-2.5 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-full bg-black/60 border border-white/15 hover:border-amber-400 text-white hover:text-amber-300 flex items-center justify-center transition-colors cursor-pointer"
+                className="absolute right-4 bottom-3.5 sm:right-2.5 sm:bottom-auto sm:top-1/2 sm:-translate-y-1/2 z-20 w-9 h-9 sm:w-8 sm:h-8 rounded-full bg-black/65 border border-white/20 hover:border-amber-400 text-white hover:text-amber-300 flex items-center justify-center transition-colors cursor-pointer"
               >
                 <ChevronRight className="w-4 h-4" />
               </button>

@@ -15,26 +15,26 @@ export default function AudioGuideSection() {
 
       <div className="relative z-10 max-w-[1040px] mx-auto px-4 sm:px-6">
         {/* Key Platform Advantages Card */}
-        <div className="max-w-[780px] mx-auto rounded-3xl border border-amber-400/20 bg-gradient-to-b from-[#0c1018] to-[#080a10] p-6 sm:p-9 shadow-[0_20px_60px_rgba(0,0,0,0.65)]">
-          <div className="flex items-center justify-center gap-4 mb-7">
-            <span className="h-px w-10 sm:w-16 bg-gradient-to-r from-transparent to-amber-400/70" />
-            <h3 className="text-center text-sm sm:text-base font-black tracking-[0.18em] text-gold-gradient uppercase">
+        <div className="max-w-[780px] mx-auto rounded-3xl border border-amber-400/20 bg-gradient-to-b from-[#0c1018] to-[#080a10] p-5 sm:p-9 shadow-[0_20px_60px_rgba(0,0,0,0.65)]">
+          <div className="flex items-center justify-center gap-3 sm:gap-4 mb-6 sm:mb-7">
+            <span className="h-px w-6 sm:w-16 bg-gradient-to-r from-transparent to-amber-400/70" />
+            <h3 className="text-center text-xs sm:text-base font-black tracking-[0.12em] sm:tracking-[0.18em] text-gold-gradient uppercase">
               KEY PLATFORM ADVANTAGES
             </h3>
-            <span className="h-px w-10 sm:w-16 bg-gradient-to-l from-transparent to-amber-400/70" />
+            <span className="h-px w-6 sm:w-16 bg-gradient-to-l from-transparent to-amber-400/70" />
           </div>
 
-          <div className="space-y-3">
+          <div className="space-y-2.5 sm:space-y-3">
             {KEY_ADVANTAGES.map((adv) => (
               <div
                 key={adv.id}
-                className="flex items-center justify-between gap-4 px-4 sm:px-5 py-3.5 rounded-xl border border-white/[0.08] bg-[#0e131e]/90 hover:border-amber-400/40 transition-colors"
+                className="flex items-center justify-between gap-3 sm:gap-4 px-3.5 sm:px-5 py-3 sm:py-3.5 rounded-xl border border-white/[0.08] bg-[#0e131e]/90 hover:border-amber-400/40 transition-colors"
               >
-                <div className="flex items-center gap-3.5 min-w-0">
-                  <span className="shrink-0 w-8 h-8 rounded-full border border-amber-400/40 bg-amber-500/10 flex items-center justify-center text-xs font-extrabold text-amber-300">
+                <div className="flex items-center gap-3 sm:gap-3.5 min-w-0">
+                  <span className="shrink-0 w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-amber-400/40 bg-amber-500/10 flex items-center justify-center text-[11px] sm:text-xs font-extrabold text-amber-300">
                     {adv.id}
                   </span>
-                  <span className="text-sm sm:text-[15px] font-semibold text-slate-100">
+                  <span className="text-[13px] sm:text-[15px] font-semibold text-slate-100 leading-snug">
                     {adv.text}
                   </span>
                 </div>

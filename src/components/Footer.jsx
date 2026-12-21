@@ -20,7 +20,7 @@ export default function Footer({ onOpenContact, onSelectCategory }) {
   return (
     <footer
       id="contact"
-      className="relative bg-[#04060a] pt-16 sm:pt-20 pb-10 border-t border-white/[0.06] starfield-bg"
+      className="relative bg-[#04060a] pt-14 sm:pt-20 pb-24 sm:pb-10 border-t border-white/[0.06] starfield-bg"
     >
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-14 border-b border-white/[0.08]">
@@ -140,7 +140,7 @@ export default function Footer({ onOpenContact, onSelectCategory }) {
             Reserved.
           </p>
 
-          <div className="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-2 rounded-full border border-white/[0.08] bg-[#0a0e16] text-[11px]">
+          <div className="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-3 sm:py-2 rounded-2xl sm:rounded-full border border-white/[0.08] bg-[#0a0e16] text-[11px] max-w-full">
             <span className="text-slate-400">Design &amp; Developed By</span>
             <button
               type="button"

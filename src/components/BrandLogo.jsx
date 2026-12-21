@@ -1,18 +1,51 @@
 export function BrandLogo({ variant = 'footer', compact = false, className = '' }) {
   const resolvedVariant = compact ? 'navbar' : variant
 
-  const sizeClasses = {
-    navbar: 'h-11 sm:h-[52px] w-auto',
-    hero: 'h-[110px] sm:h-[140px] lg:h-[156px] w-auto',
-    modal: 'h-16 sm:h-20 w-auto',
-    footer: 'h-24 sm:h-28 w-auto',
+  const config = {
+    navbar: {
+      src: '/images/tirupati-logo-sm.png',
+      width: 240,
+      height: 118,
+      size: 'h-10 sm:h-[52px] w-auto',
+      loading: 'eager',
+      fetchPriority: 'high',
+    },
+    hero: {
+      src: '/images/tirupati-logo.png',
+      width: 600,
+      height: 296,
+      size: 'h-[110px] sm:h-[140px] lg:h-[156px] w-auto',
+      loading: 'eager',
+      fetchPriority: 'high',
+    },
+    modal: {
+      src: '/images/tirupati-logo-sm.png',
+      width: 240,
+      height: 118,
+      size: 'h-16 sm:h-20 w-auto',
+      loading: 'eager',
+      fetchPriority: 'auto',
+    },
+    footer: {
+      src: '/images/tirupati-logo.png',
+      width: 600,
+      height: 296,
+      size: 'h-24 sm:h-28 w-auto',
+      loading: 'lazy',
+      fetchPriority: 'auto',
+    },
   }[resolvedVariant]
 
   return (
     <img
-      src="/images/tirupati-logo.png"
+      src={config.src}
+      width={config.width}
+      height={config.height}
       alt="Tirupati Panel — B2B & B2C Panel Provider"
-      className={`${sizeClasses} object-contain select-none drop-shadow-[0_0_16px_rgba(245,176,20,0.25)] ${className}`}
+      loading={config.loading}
+      decoding="async"
+      fetchPriority={config.fetchPriority}
+      className={`${config.size} object-contain select-none drop-shadow-[0_0_16px_rgba(245,176,20,0.25)] ${className}`}
       draggable={false}
     />
   )
@@ -39,6 +72,8 @@ export function PanelLogo({ src, alt, heightClass = 'h-16 sm:h-[74px]' }) {
     <img
       src={src}
       alt={alt}
+      loading="lazy"
+      decoding="async"
       className={`${heightClass} max-w-[215px] w-auto object-contain select-none drop-shadow-[0_4px_18px_rgba(0,0,0,0.45)]`}
       draggable={false}
     />

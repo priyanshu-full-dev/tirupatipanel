@@ -32,24 +32,24 @@ export function ScrollProgressGlow() {
 
 export function FloatingActionButtons() {
   return (
-    <div className="fixed right-4 sm:right-5 bottom-5 z-40 flex flex-col gap-3">
+    <div className="fixed right-3 sm:right-5 bottom-[max(1rem,env(safe-area-inset-bottom))] z-40 flex flex-col gap-2.5 sm:gap-3">
       <a
         href={SITE_CONFIG.telegramUrl}
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on Telegram"
-        className="w-12 h-12 sm:w-13 sm:h-13 rounded-full bg-[#229ed9] text-white flex items-center justify-center shadow-[0_8px_24px_rgba(34,158,217,0.45)] hover:scale-110 active:scale-95 transition-transform"
+        className="w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-[#229ed9] text-white flex items-center justify-center shadow-[0_8px_24px_rgba(34,158,217,0.45)] hover:scale-110 active:scale-95 transition-transform"
       >
-        <TelegramIcon className="w-6 h-6" />
+        <TelegramIcon className="w-5 h-5 sm:w-6 sm:h-6" />
       </a>
       <a
         href={`https://wa.me/${SITE_CONFIG.whatsappNumber}`}
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
-        className="w-12 h-12 sm:w-13 sm:h-13 rounded-full bg-[#25d366] text-white flex items-center justify-center shadow-[0_8px_24px_rgba(37,211,102,0.45)] hover:scale-110 active:scale-95 transition-transform"
+        className="w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-[#25d366] text-white flex items-center justify-center shadow-[0_8px_24px_rgba(37,211,102,0.45)] hover:scale-110 active:scale-95 transition-transform"
       >
-        <WhatsAppIcon className="w-6 h-6" />
+        <WhatsAppIcon className="w-5 h-5 sm:w-6 sm:h-6" />
       </a>
     </div>
   )
