@@ -3,9 +3,9 @@ import {
   ArrowDownRight,
   ChevronLeft,
   ChevronRight,
-  Globe,
   Headphones,
   Layers,
+  ShieldCheck,
   Zap,
 } from 'lucide-react'
 import { HERO_SLIDES, STATS } from '../data/siteData.js'
@@ -60,7 +60,7 @@ const RIGHT_ORBS = [
 ]
 
 const TRUST_CHIPS = [
-  { icon: Globe, label: 'Live DNS: Tirupatipanel.com' },
+  { icon: ShieldCheck, label: '100% Secure & Trusted' },
   { icon: Layers, label: 'Rental & Whitelabel' },
   { icon: Headphones, label: 'WhatsApp: +1 581 900 1966' },
 ]

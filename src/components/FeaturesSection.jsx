@@ -90,7 +90,7 @@ export default function FeaturesSection() {
 
           <p className="mt-3.5 text-sm sm:text-[15.5px] text-slate-400 leading-relaxed">
             Everything you need to run a fast, secure, and reliable{' '}
-            <span className="text-amber-300/95 font-medium">Tirupati Panel</span> setup on Live DNS.
+            <span className="text-amber-300/95 font-medium">Tirupati Panel</span> setup.
           </p>
         </div>
 

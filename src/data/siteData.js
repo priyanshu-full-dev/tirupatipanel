@@ -11,7 +11,6 @@ export const SITE_CONFIG = {
   telegramUrl: 'https://t.me/Tirupatipaneldlmdlsmdladmin',
   instagramUrl: 'https://www.instagram.com/tirupatipanelhub?cnvx=eDR4cjJsNDVrZXJk',
   tagline: "B2B & B2C • Rental Sites • Whitelabel Development on Your Domain",
-  liveDnsLabel: 'Live DNS with Tirupatipanel.com',
   disclaimer:
     'Important Notice: Tirupatipanel.com is for informational & B2B/B2C panel software solutions only. Services are strictly intended for authorized partners in permitted jurisdictions.',
   socials: [
@@ -45,7 +44,7 @@ export const SITE_CONFIG = {
 export const HERO_SLIDES = [
   {
     id: 'slide-1',
-    badge: 'LIVE DNS WITH TIRUPATIPANEL.COM',
+    badge: 'TRUSTED • INSTANT • 24/7 ACTIVE',
     line1: 'WELCOME TO',
     line2Prefix: 'THE',
     line2Highlight: 'TIRUPATI PANEL',
@@ -57,10 +56,10 @@ export const HERO_SLIDES = [
   },
   {
     id: 'slide-2',
-    badge: 'RENTAL SITES & WHITELABEL ON YOUR DOMAIN',
+    badge: 'RENTAL SITES & WHITELABEL DEVELOPMENT',
     line1: 'LAUNCH WITH',
-    line2Prefix: 'LIVE DNS',
-    line2Highlight: 'TIRUPATIPANEL.COM',
+    line2Prefix: 'THE',
+    line2Highlight: 'TIRUPATI PANEL',
     serviceLine: 'Custom Domain • Fast Setup • Full Admin Control',
     subtitle:
       'Get rental sites, custom-branded whitelabel development on your own domain, multi-tier Admin/SMDL/MDL/DL hierarchy, and mobile-first dashboards.',
@@ -168,8 +167,8 @@ export const PANELS = [
 
 export const SHOWCASE_HIGHLIGHTS = [
   'B2B & B2C Exchange & Casino Panels',
-  "Rental Sites & Whitelabel (Your Domain)",
-  'Live DNS with Tirupatipanel.com',
+  'Rental Sites & Whitelabel (Your Domain)',
+  'Super Fast Deposit & Withdrawal',
   '24/7 WhatsApp (+1 581 900 1966)',
 ]
 

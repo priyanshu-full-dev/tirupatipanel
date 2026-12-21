@@ -28,9 +28,8 @@ export default function Footer({ onOpenContact, onSelectCategory }) {
           <div className="lg:col-span-4 space-y-4">
             <BrandLogo />
             <p className="text-[13.5px] leading-relaxed text-slate-400 max-w-xs">
-              B2B &amp; B2C, Rental Sites &amp; Whitelabel Development on your domain.{' '}
-              <strong className="text-amber-300 font-semibold">Live DNS with Tirupatipanel.com</strong>{' '}
-              — super fast service &amp; 24/7 dedicated support.
+              B2B &amp; B2C, Rental Sites &amp; Whitelabel Development on your domain — super fast
+              service &amp; 24/7 dedicated support.
             </p>
             <div className="flex flex-col gap-2 text-sm">
               <a
@@ -111,9 +110,7 @@ export default function Footer({ onOpenContact, onSelectCategory }) {
                 RENTAL SITES &amp; WHITELABEL DEVELOPMENT
               </h4>
               <p className="mt-2 text-xs leading-relaxed text-slate-400">
-                Launch on your own domain with Live DNS via{' '}
-                <strong className="text-amber-300">Tirupatipanel.com</strong>. Contact us directly on
-                Telegram or WhatsApp!
+                Launch your brand on your own domain. Contact us directly on Telegram or WhatsApp!
               </p>
 
               <button

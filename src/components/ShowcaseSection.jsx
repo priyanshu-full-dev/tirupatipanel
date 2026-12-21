@@ -57,9 +57,8 @@ export default function ShowcaseSection({ onOpenContact }) {
 
           <p className="text-sm sm:text-[15px] text-slate-300/90 leading-relaxed">
             <strong className="text-white font-semibold">Tirupati Panel</strong> offers B2B &amp;
-            B2C panels, rental sites, and custom whitelabel development on your own domain with{' '}
-            <strong className="text-amber-400 font-semibold">Live DNS via Tirupatipanel.com</strong>
-            . Launch with instant activation and 24/7 WhatsApp support (
+            B2C panels, rental sites, and custom whitelabel development on your own domain. Launch
+            with instant activation and 24/7 WhatsApp support (
             <strong className="text-amber-300 font-semibold">+1 581 900 1966</strong>).
           </p>
 
